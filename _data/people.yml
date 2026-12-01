@@ -11,28 +11,28 @@ ardi:
     image: /img/people/ardi.jpeg
     webpage: https://madadi.one/
     role: grad
-    bio: PhD Student (MPI-SP)
+    bio: PhD Student (CISPA)
 
 gaetano:
     display_name: "Gaetano Sapia"
     image: /img/people/gaetano.jpeg
     webpage: https://www.linkedin.com/in/gaetano-sapia-353999190/
     role: grad
-    bio: PhD Student (MPI-SP)
+    bio: PhD Student (CISPA / ERC)
 
 junming:
     display_name: "Junming Liu"
     image: /img/people/junming.jpeg
     webpage: https://www.linkedin.com/in/junming-liu-66ba78329/
     role: grad
-    bio: PhD Student (MPI-SP)
+    bio: PhD Student (RUB / ERC)
 
 jing:
     display_name: "Jing Liu"
     image: /img/people/jing.jpeg
     webpage: https://jing6.netlify.app/
     role: grad
-    bio: PhD Student (MPI-SP)
+    bio: PhD Student (RUB / ERC)
 
 hannah2:
     display_name: "Hannah Freudenberger"
