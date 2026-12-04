@@ -101,6 +101,13 @@ philipp:
     role: alum
     bio: "PhD 2025. Now at Fuzzware.io"
 
+bushra:
+    display_name: "Bushra Ashfaque" 
+    image: /img/people/bushra.png
+    webpage: https://www.linkedin.com/in/bashfaqu/
+    role: grad
+    bio: "PhD student (CARIAD)"
+
 leon:
     display_name: "Leon Weiß"
     webpage: https://informatik.rub.de/softsec/people/
